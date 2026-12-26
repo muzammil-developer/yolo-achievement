@@ -27,3 +27,19 @@ I am learning how to collaborate with GitHub
 and manage changes using branches.
 
 My goal is to become a better developer.
+
+## My Developer Journey 🚀
+
+I am continuously improving my development skills.
+
+### My Current Focus
+
+- Frontend Development
+- JavaScript
+- React
+- Firebase
+- Git and GitHub
+
+My goal is to become a professional software developer.
+
+Keep Learning, Keep Building! 💻
