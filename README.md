@@ -19,4 +19,11 @@ This repository is part of my GitHub learning journey.
 - React
 - Firebase
 
-Created by Muzammil Hussain.
+## My First Pull Request
+
+This is my first pull request.
+
+I am learning how to collaborate with GitHub
+and manage changes using branches.
+
+My goal is to become a better developer.
