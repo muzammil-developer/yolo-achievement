@@ -43,3 +43,16 @@ I am continuously improving my development skills.
 My goal is to become a professional software developer.
 
 Keep Learning, Keep Building! 💻
+
+## My Contribution
+
+I am actively learning GitHub collaboration.
+
+This repository is my first collaboration project.
+I am practicing:
+- Editing files
+- Making commits
+- Collaborating with other developers
+- Understanding GitHub workflows
+
+**Contributor:** Muzammil Hussain
